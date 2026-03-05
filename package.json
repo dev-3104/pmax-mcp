@@ -1,0 +1,41 @@
+{
+  "name": "pmax-mcp",
+  "version": "1.0.0",
+  "description": "Google P-Max Ads optimization MCP server with Gemini AI",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "pmax-mcp": "./bin/setup.js",
+    "pmax-mcp-server": "./src/server.js"
+  },
+  "scripts": {
+    "setup": "node bin/setup.js",
+    "start": "node src/server.js",
+    "test": "node tests/index.js",
+    "test:unit": "node tests/index.js --unit",
+    "test:mock": "node tests/index.js --mock",
+    "test:mcp": "node tests/index.js --mcp",
+    "test:live": "node tests/smoke.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@google/generative-ai": "^0.21.0",
+    "google-auth-library": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/pmax-mcp.git"
+  },
+  "keywords": [
+    "google-ads",
+    "pmax",
+    "mcp",
+    "gemini",
+    "optimization",
+    "claude"
+  ],
+  "license": "MIT"
+}
