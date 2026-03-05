@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # P-Max MCP — Universal Installer
-# Usage: curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/pmax-mcp/main/install.sh | bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/dev-3104/pmax-mcp/main/install.sh | bash
 #
 # Works on: macOS, Linux, Windows (Git Bash / WSL)
 # Requires: Node.js 18+, git
@@ -56,7 +56,7 @@ if [ -d "$INSTALL_DIR" ]; then
   ok "Updated to latest version"
 else
   info "Cloning from GitHub..."
-  git clone https://github.com/YOUR_USERNAME/pmax-mcp.git "$INSTALL_DIR" --quiet
+  git clone https://github.com/dev-3104/pmax-mcp.git "$INSTALL_DIR" --quiet
   ok "Cloned to $INSTALL_DIR"
 fi
 

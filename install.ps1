@@ -1,5 +1,5 @@
 # P-Max MCP — Windows Installer
-# Usage: irm https://raw.githubusercontent.com/YOUR_USERNAME/pmax-mcp/main/install.ps1 | iex
+# Usage: irm https://raw.githubusercontent.com/dev-3104/pmax-mcp/main/install.ps1 | iex
 #
 # Works on: Windows 10/11 with PowerShell 5+
 # Requires: Node.js 18+, Git for Windows
@@ -47,7 +47,7 @@ if (Test-Path $InstallDir) {
     ok "Updated to latest version"
 } else {
     info "Cloning from GitHub..."
-    git clone https://github.com/YOUR_USERNAME/pmax-mcp.git $InstallDir --quiet
+    git clone https://github.com/dev-3104/pmax-mcp.git $InstallDir --quiet
     ok "Cloned to $InstallDir"
 }
 

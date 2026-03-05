@@ -9,23 +9,23 @@
 
 ### Option A — GitHub direct via npx ✅ Recommended
 ```bash
-npx github:YOUR_USERNAME/pmax-mcp
+npx github:dev-3104/pmax-mcp
 ```
 Zero npm account, zero setup. Works everywhere Node.js is installed.
 
 ### Option B — curl installer (Mac / Linux)
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/pmax-mcp/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/dev-3104/pmax-mcp/main/install.sh | bash
 ```
 
 ### Option C — PowerShell installer (Windows)
 ```powershell
-irm https://raw.githubusercontent.com/YOUR_USERNAME/pmax-mcp/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/dev-3104/pmax-mcp/main/install.ps1 | iex
 ```
 
 ### Option D — Git clone (manual)
 ```bash
-git clone https://github.com/YOUR_USERNAME/pmax-mcp.git
+git clone https://github.com/dev-3104/pmax-mcp.git
 cd pmax-mcp
 npm install
 node bin/setup.js
@@ -155,7 +155,7 @@ Every write is logged to `~/.pmax-mcp/audit.log`.
 cd ~/.pmax-mcp-server && git pull && npm install
 
 # If using npx github: — always runs latest automatically
-npx github:YOUR_USERNAME/pmax-mcp
+npx github:dev-3104/pmax-mcp
 ```
 
 ---
@@ -164,7 +164,7 @@ npx github:YOUR_USERNAME/pmax-mcp
 
 | Error | Fix |
 |-------|-----|
-| `Config not found` | Run setup again: `npx github:YOUR_USERNAME/pmax-mcp` |
+| `Config not found` | Run setup again: `npx github:dev-3104/pmax-mcp` |
 | `invalid_grant` | Refresh token expired — re-run setup to re-authenticate |
 | `403 Developer token` | Basic access works for test accounts. Production needs Standard access (free Google review) |
 | `Write operations disabled` | Set `"enableWrites": true` in `~/.pmax-mcp/config.json` |
